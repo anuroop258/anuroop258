@@ -36,6 +36,14 @@
 **Automation & data:** Playwright · Pandas · NumPy · OpenCV · Matplotlib  
 **Cloud & delivery:** GitHub Actions · Docker · Cloudflare Pages · Cloudflare D1
 
+## Upstream open-source contributions
+
+- [Crawl4AI #2678](https://github.com/unclecode/crawl4ai/pull/2678) — privacy signal handling and regression tests for the documentation analytics script.
+- [AWS Labs AI-DLC #4275](https://github.com/awslabs/aidlc-workflows/pull/4275) — advisory warning for differences between planned and actual Construction order.
+- [AWS Labs AI-DLC #4273](https://github.com/awslabs/aidlc-workflows/pull/4273) — preserve skipped Units across Construction iteration modes.
+
+These are submitted pull requests, not merged changes. Follow the linked PRs for their current review status.
+
 ## Currently focused
 
 Going deeper into backend engineering and established codebases: API correctness, concurrency, data integrity, test infrastructure, and maintainable developer tooling. Also pursuing meaningful upstream open-source contributions through reproducible issues, focused fixes, regression tests, and maintainer review.
